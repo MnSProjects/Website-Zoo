@@ -1,0 +1,955 @@
+/* Komplette Seite */
+body {
+    background-image: url("Projekt\ Zoo/back2.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow: auto;
+}
+
+/* Seite im Container */
+#app {
+    width: 940px;
+    height: 100%;
+    margin-top: 6%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    a:link { text-decoration: none;}
+    a:hover {text-decoration: underline;}
+}
+
+
+/* Kopfzeile */
+#topbar {
+    position: absolute;
+    width: 97.9%;
+    height: 160px;
+    margin: 0 0 0 0.63%;
+    display: grid;
+    background-image: url("Projekt\ Zoo/logo_zoo_neu.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+/*    border: 1px solid red; */
+    a:link { color: #000000; }  /* Unbesucht*/
+    a:visited { color: #ac2edd; } /* Besucht*/
+    a:hover { color: #FF0000; } /* Hover*/
+    a:active { color: #008000; } /* Aktiv*/  
+}
+
+#grid1 {
+    margin: 0% 0% 0% 0%;
+    padding: 3% 2% 0% 0%;
+    text-align: right;
+    color: #ffffff;
+    font-size: 170%;
+}
+
+#toggleLanguage {
+  position: absolute;
+  background-color: rgb(231, 231, 231);
+  cursor: pointer;
+  margin: 10% 0 0 -97.5%;
+}
+
+/* Navigation linke Seite */
+#sidebar {
+    position: absolute;
+    width: 27%;
+    min-height: 710px;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: 33% 33% 34%;
+    gap: 1%;
+    margin: 18.5% 0 0 0%;
+/*    border: 1px solid red; */
+    a:link { color: #000000; }  /* Unbesucht*/
+    a:visited { color: #ac2edd; } /* Besucht*/
+    a:hover { color: #FF0000; } /* Hover*/
+    a:active { color: #008000; } /* Aktiv*/ 
+}
+/*
+#sidebar div {
+    border: 2px solid red;
+    border-radius: 0%;
+}
+*/
+#grid2 {
+    background-color: azure;
+    margin-left: 2%;
+    color: #000000;
+    opacity: 0.85;
+    padding: 2% 0 0 4%;    
+}
+
+#headNav {
+    background-color: rgba(128, 128, 128, 0.726);
+    text-align: center;
+    margin-left: -4.2%;
+}
+
+#grid3 {
+    background-color: azure;
+    margin-left: 2%;
+    color: #000000;
+    opacity: 0.85;
+    padding: 2% 0 0 4%;    
+}
+
+#grid4 {
+    margin-left: 2%;
+    color: #000000;
+    font-size: 120%;
+    text-decoration:#008000;
+    opacity: 0.9;
+    padding: 2% 0 0 4%;    
+    a:link { text-decoration: none; color: #000000; }  /* Unbesucht*/
+    a:visited { color: #000000; } /* Besucht*/
+    a:hover { color: #FF0000; } /* Hover*/
+    a:active { color: #000000; } /* Aktiv*/ 
+}
+
+#anfahrtBild {
+    display: block;
+    height: 100%;
+    width: 104%;
+    margin: -2% 0 0 -4%;
+    background-image: url("Projekt\ Zoo/anfahrt_zoo_neu.png");
+    background-size: cover;
+    background-position: center;
+    text-decoration: none;
+}
+
+#kontakt {
+    position: absolute;
+    top: 72%;
+}
+
+#oeffnung {
+    position: absolute;
+    top: 80%;
+}
+
+#wochenzeitEins {
+    position: absolute;
+    top: 87%;
+}
+
+#wochenzeitZwei {
+    position: absolute;
+    top: 89.91%;
+}
+
+span {
+    background-color: rgba(128, 128, 128, 0.726);
+    padding: 0 1%;
+}
+
+/* Haupttext rechte Seite */
+#mainbar {
+    position: absolute;
+    width: 73%;
+    min-height: 710px;
+    margin: 18.5% 0% 0% 27%;
+    display: grid;
+/*    border: 1px solid #e92020; */
+}
+
+#grid5 {
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    background-color: azure;
+    /*background-color: rgb(193, 230, 120);*/
+    font-size: 105%;
+}
+#mainBild {
+    position: relative;
+    background-image: url("Projekt\ Zoo/main_zoo.png");
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+/*    border: 1px solid red; */
+    height: 50%;
+    width: 100%;
+}
+
+#mainText {
+    overflow-y: auto;
+    position: relative;
+/*    border: 1px solid red; */
+    height: 88%;
+    width: 100%;
+}
+
+#gridTiere {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+#gridBesuch {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+    a:link { color: rgb(9, 77, 9); }  /* Unbesucht*/
+    a:visited { color: #ac2edd; } /* Besucht*/
+    a:hover { color: #FF0000; } /* Hover*/
+    a:active { color: #008000; } /* Aktiv*/
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    padding: 50% 0;
+    border-style: double;
+}
+
+.td1 {
+    padding: 1%;
+    text-align: left;
+}
+
+.td2 {
+    text-align: right;
+    padding-right: 2%;
+}
+
+.td3 {
+    text-align: center;
+}
+
+.td4 {
+    text-align: right;
+}
+
+th {
+    border-style: double;
+}
+
+.th2 {
+    width: 110px;
+}
+
+.th3 {
+    width: 85px;
+}
+
+.th4 {
+    width: 85px;
+}
+
+#gridShop {
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+.count_span {
+    background-color: #cfcfcf;
+    padding: 1% 3% 1% 3%;
+}
+
+#monthTitle {
+  position: absolute;
+  border: 3px dotted rgba(73, 199, 73, 0.76);
+  inline-size: 30%;
+  transform: translateX(87%);
+  text-align: center;
+  font-size: 150%;
+  color: #000000;
+  margin: 1% 0 1% 6%;
+}
+
+.monthControls button {
+  position: relative;
+  background-color: #fffd9c73;
+  cursor: pointer;
+}
+
+#toggleWeekstart {
+margin: 1% 0 0 -13.4%;
+width: 27%;
+transform: translateX(50%);
+}
+
+#prevMonth {
+    width: 16%;
+  margin: 4% 0 0 18.5%;
+}
+
+#nextMonth {
+    width: 16%;
+    margin: 4% 0 0 32%;
+}
+
+.calendar {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1%;
+  margin: 3% 0 0 15.8%;
+  width: 70%;
+  height: 70%;
+}
+
+.weekday {
+  position: relative;
+  font-weight: 700;
+  height: 20px;
+  border: 0.12em solid #000;
+  padding: 1%;
+  background: #245a7494;
+  text-align: center;
+  border-radius: 15%;
+}
+
+.day {
+  position: relative;
+  border: 0.12em solid #000;
+  padding: 1%;
+  background: azure;
+  box-sizing: border-box;
+  user-select: none;
+  border-radius: 7%;
+}
+
+.dayToday {
+  border: 0.22em solid #2ed40d;
+  background: #ffd67e;
+}
+
+.dayWeekend {
+  border: 0.18em solid #000000;
+  background: #b6c9c4b7;
+}
+
+.dayEmpty {
+  border: 0.12em solid transparent;
+  background: transparent;
+}
+
+.daySelected {
+  outline: 0.22em solid #7b00ff;
+  background: #e6d9ff;
+}
+
+#calendarDays {
+  display: contents;
+}
+
+#calendarWeekdays {
+  display: contents;
+}
+
+#selectedDate {
+  position: relative;
+  color: #a80000;
+  margin-top: 4%;
+  font-weight: 700
+}
+
+#bestellbutton {
+  margin: 0 0 0 87.5%;
+  background-color: #fffd9c73;
+  width: 12%;
+  cursor: pointer;
+  a:link { text-decoration: none; color: #000000; }
+  a:hover { color: #FF0000; }
+}
+
+#gridTiereMain {
+    overflow-x: hidden;
+    overflow-y: hidden;
+    height: 100%;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red;  */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+#gridTiere {
+    position: absolute;
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 46% 2% 0 5%;
+    height: 56%;
+    width: 89%;
+    background-color: rgba(213, 248, 248, 0.877);
+}
+
+.tierContainer {
+    position: relative;
+    margin: 0 0 5% 0;
+    height: 55%;
+    /*border: 2px solid red;*/
+}
+
+.tierTL {
+    position: absolute;
+    height: 100%;
+    width: 59%;
+ /*   border: 2px solid rgb(0, 110, 255);*/
+}
+
+.tierBR {
+    position: absolute;
+    height: 100%;
+    width: 40%;
+    margin: 0 0 0 60%;
+    border-radius: 10%;
+  /*  border: 2px solid rgb(85, 204, 16);*/
+}
+
+.tierBL {
+    position: absolute;
+    height: 100%;
+    width: 40%;
+    border-radius: 10%;
+  /*  border: 2px solid rgb(255, 238, 0);*/
+}
+
+.tierTR {
+    position: absolute;
+    height: 100%;
+    width: 59%;
+    margin: 0 0 0 41%;
+ /*   border: 2px solid rgb(187, 18, 145);*/
+}
+
+#tierEinsB {
+    background-image: url("Projekt\ Zoo/äffchen_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierZweiB {
+    background-image: url("Projekt\ Zoo/bären_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierDreiB {
+    background-image: url("Projekt\ Zoo/delfine_haie_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierVierB {
+    background-image: url("Projekt\ Zoo/eichhörnchen_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierFuenfB {
+    background-image: url("Projekt\ Zoo/elefanten_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierSechsB {
+    background-image: url("Projekt\ Zoo/gadse_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierSiebenB {
+    background-image: url("Projekt\ Zoo/giraffen_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierAchtB {
+    background-image: url("Projekt\ Zoo/gottesanbeter_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierNeunB {
+    background-image: url("Projekt\ Zoo/pferderennen_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierZehnB {
+    background-image: url("Projekt\ Zoo/pinguine_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierElfB {
+    background-image: url("Projekt\ Zoo/schweine_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierZwoelfB {
+    background-image: url("Projekt\ Zoo/spinnen_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierDreizehnB {
+    background-image: url("Projekt\ Zoo/vögel_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#tierVierzehnB {
+    background-image: url("Projekt\ Zoo/ziegen_zoo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#gridVeranstaltungen {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+#gridSchule {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+#schuleBild1 {
+    position: relative;
+    background-image: url("Projekt\ Zoo/unterwasser_zoo.png");
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+/*    border: 1px solid red; */
+    height: 40%;
+    width: 100%;
+}
+
+#schuleText2 {
+    position: relative;
+/*    border: 1px solid red; */
+    height: 50%;
+    width: 100%;
+}
+
+#schuleBild2 {
+    position: relative;
+    background-image: url("Projekt\ Zoo/spielplatz_zoo.png");
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+/*    border: 1px solid red; */
+    height: 40%;
+    width: 100%;
+}
+
+#gridGondoletta {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+#gondolettaBild {
+    position: relative;
+    background-image: url("Projekt\ Zoo/gondoletta_neu_zoo.png");
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+/*    border: 1px solid red; */
+    height: 40%;
+    width: 100%;
+}
+
+#gondolettaText {
+    position: relative;
+/*    border: 1px solid red; */
+    height: 75%;
+    width: 100%;
+}
+
+#gridArtenschutz {
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+.projekt-container {
+    width: 100%;
+    max-width: 600px;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.titles {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.title {
+    cursor: pointer;
+    font-size: 16px;
+    opacity: 0.7;
+    transition: 0.3s;
+    text-align: center;
+    flex: 1;
+}
+
+.title.active {
+    border: 3px dotted rgba(73, 199, 73, 0.76);
+    font-size: 18px;
+    opacity: 1;
+    font-weight: bold;
+    color: rgb(9, 77, 9);
+}
+
+.content {
+    position:absolute;
+    height: 540px;
+    width: 580px;
+    padding: 1% 2% 0% 2%;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    overflow-y: auto;
+    border-radius: 8px;
+}
+
+#gridGastro {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+#gridSpeisekarte {
+    margin: 0% 2% 0 2%;
+    padding: 0% 2% 0% 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+    text-align: center;
+}
+
+.mySlides {
+  display: none;
+}
+
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 30%;
+  margin: 20% 5% 0 5%;
+  color: rgb(9, 77, 9);
+  font-weight: bold;
+  font-size: 300%;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev {
+  left: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover, .bottom:hover {
+  background-color: rgba(196, 196, 196, 0.8);
+}
+
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 2% 0 0 0;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.dot.active, .dot:hover {
+  background-color: rgb(9, 77, 9);
+}
+
+.fade {
+  animation-name: fade;
+  animation-duration: 2.5s;
+}
+
+@keyframes fade {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}   
+
+#gridNewslatter {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+#aboKontakt {
+    position: absolute;
+    height: 35%;
+    width: 88%;
+    top: 64%;
+}
+ /*emailAboAT, emailAbotAE, emailAboBT, emailAbotBE */
+
+#emailAboAT {
+   position: absolute;
+   top: 20.9%;
+   left: 52%;
+}
+
+#emailAboAE {
+   position: absolute;
+   top: 34.4%;
+   left: 52%;
+}
+
+#emailAboBT {
+   position: absolute;
+   top: 42.5%;
+   left: 52%;
+}
+
+
+#emailAboBE {
+   position: absolute;
+   top: 55.3%;
+   left: 52%;
+}
+
+#abobutton {
+  position: relative;
+  text-align: center;
+  background-color: #fffd9c73;
+  cursor: pointer;
+  width: 90px;
+  margin: 5% 0 0 38.5%;
+}
+
+#gridKarriere {
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+.karriere-container {
+    width: 100%;
+    max-width: 600px;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.titlesKarriere {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-around;
+    margin-bottom: 5px;
+}
+
+.titleKarriere {
+    cursor: pointer;
+    font-size: 16px;
+    opacity: 0.7;
+    transition: 0.3s;
+    text-align: center;
+    flex: 1;
+}
+
+.titleKarriere.active {
+    border: 3px dotted rgba(73, 199, 73, 0.76);
+    font-size: 18px;
+    opacity: 1;
+    font-weight: bold;
+    color: rgb(9, 77, 9);
+}
+
+.contentKarriere {
+    position:absolute;
+    height: 510px;
+    width: 580px;
+    padding: 1% 2% 0% 2%;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    overflow-y: auto;
+    border-radius: 8px;
+}
+
+#gridBarriere {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+#gridKontakt {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+#pflicht {
+    font-size: 80%;
+    line-height: 0;
+}
+
+#datenverarbeitung-container {
+    margin: 0 0 5% 10%;
+}
+
+#datenBestaetigung {
+    position: relative;
+    margin: 10% 0 0 -7%;
+}
+
+#datenverarbeitung {
+    position: relative;
+    margin: -12% 0 0 0;
+}
+
+#kontaktbutton {
+  position: relative;
+  text-align: center;
+  background-color: #fffd9c73;
+  cursor: pointer;
+  width: 90px;
+  margin: 4% 0 0 35%;
+}
+
+/* Fußzeile */
+#bottombar {
+    position: absolute;
+    width: 98%;
+    height: 115px;
+    /*border: 1px solid red; */
+    margin: 96.5% 0% 0 0.5%;
+    a:link { text-decoration: underline; color: #000000; }  /* Unbesucht*/
+    a:visited { color: #ac2edd; } /* Besucht*/
+    a:hover { color: #FF0000; } /* Hover*/
+    a:active { color: #008000; } /* Aktiv*/  
+}
+
+#grid6 {
+    position: absolute;
+    margin: 1% 0% 0% 0%;
+    height: 92%;
+    text-align: center;
+    padding: 0% 20% 0.1% 20%;
+    /*border: 2px solid red;  */
+    background-color: azure;
+    opacity: 0.85;
+}
+
+#gridImpressum {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+#gridDatenschutz {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+
+#gridAgb {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0% 2% 0 5%;
+    padding: 0 2% 0 2%;
+/*    border: 2px solid red; */
+    border-radius: 0%;
+    background-color: azure;
+    font-size: 105%;
+}
+ 
+.Umbruch {
+    line-height: 0;
+} 

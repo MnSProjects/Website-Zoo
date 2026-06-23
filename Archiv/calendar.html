@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,
+        initial-scale=1.0">
+        <link rel="stylesheet" href="calendar.css">
+        <title>P&P Terminkalender</title>
+    </head>
+    <body>
+        <header></header>
+        <nav>
+            <div class="accountControls">
+                <button id="logIn"></button>
+                <button id="signIn"></button>
+                <button id="logOut"></button>
+                
+            </div>
+            <!-- <div class="calendarControls">
+                <button id="groupCalendar">Gruppen Kalender</button>
+                <button id="personalCalendar">Persönlicher Kalender</button>
+            </div> -->
+            <h2 id="monthTitle"></h2>
+            <div class="monthControls">
+                <button id="toggleWeekstart"></button>
+                <div id="arrowButtons">
+                    <button id="prevMonth"></button>
+                    <button id="nextMonth"></button>
+                </div>    
+                <button id="toggleLanguage"></button>
+            </div>
+        </nav>
+        <main>
+            <div class="calendar" id="calendar">
+                <div id="calendarWeekdays"></div>
+                <div id="calendarDays"></div>
+            </div>
+            <p id="selectedDate"></p>
+        </main>
+        <script src="calendar.js"></script>
+    </body>
+</html>

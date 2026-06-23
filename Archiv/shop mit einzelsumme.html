@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="zoo.css">
+    <title>Zoopark</title>
+</head>
+<body>
+    <div id="app">
+        <div id="topbar"> <!--Kopfzeile-->
+            <div id="grid1">
+                <h2 id="headTop"><span>Ein Tierpark der modernen Welt</span></h2>
+            </div>
+        </div>
+        <div id="sidebar"> <!--Navigation links vertikal-->
+            <div id="grid2">
+                <h2 id="headNav">Navigation</h2>
+                <nav>
+                    <p><a href="zoo_tierstadt.html">» Startseite</a></p>
+                    <p><a href="besuch.html">» Besuchen Sie uns</a></p>
+                    <p><a href="tiere.html">» Tiere & Gehege</a></p>
+                    <p><a href="veranstaltungen.html">» Veranstaltungen</a></p>
+                    <p><a href="schule.html">» Für Familien & Schulen</a></p>
+                </nav>
+            </div>
+            <div id="grid3">
+                <nav>
+                    <p><a href="gondoletta.html">» Gondolettasaison</a></p>
+                    <p><a href="artenschutz.html">» Artenschutzprojekte</a></p>
+                    <p><a href="gastro.html">» Café & Gastronomie</a></p>
+                    <p><a href="newslatter.html">» Newsletter abonnieren</a></p>
+                    <p><a href="karriere.html">» Karrierre & Ehrenamt</a></p>
+                    <p><a href="barriere.html">» Barrierefreiheit</a></p>
+                </nav>
+            </div>
+            <div id="grid4"><a href="impressum.html">
+                <br><br><br><h3>Öffnungszeiten:</h3>
+                <p><span>Mo - Fr  09:00 - 19:00 Uhr</span><br>
+                <span>Sa - So 10:00 - 18:00 Uhr</span></p></a>
+            </div>
+        </div>
+        <div id="mainbar"> <!--Haupttext rechts-->
+            <div id="gridShop">
+                <h1 id="headMain">Ticketshop</h1>
+                <div class="projekt-container">
+                    <div class="titles">
+                        <h3 class="title active" data-target="tagestickets">Tagestickets</h3>
+                        <h3 class="title" data-target="jahrestickets">Jahrestickets</h3>
+                    </div>
+                    <div class="content" id="tagestickets">
+						<h2>Tagestickets</h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1">Kategorie</th>
+									<th class="th2">Preise</th>
+									<th class="th3">Anzahl</th>
+                                    <th class="th4">Summe</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="td1">Erwachsene</td>
+									<td class="td2">15,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('adult', -1)">-</button>
+                                        <span class="count_span" id="count_adult">0</span>
+                                        <button onclick="changeCount('adult', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_adult">0,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Kinder (4-15 Jahre)</td>
+									<td class="td2">7,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('child', -1)">-</button>
+                                        <span class="count_span" id="count_child">0</span>
+                                        <button onclick="changeCount('child', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_child">0,00 €</td>
+								</tr>
+								</tr>
+								<tr>
+									<td class="td1">Kinder unter 4 Jahren</td>
+									<td class="td2">kostenlos</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('child_free', -1)">-</button>
+                                        <span class="count_span" id="count_child_free">0</span>
+                                        <button onclick="changeCount('child_free', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_child_free">0,00 €</td>
+								</tr>
+								</tr>
+								<tr>
+									<td class="td1">Ermäßigt (Senioren ab 65, Schüler, Studenten, Schwerbehinderte)</td>
+									<td class="td2">9,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('reduced', -1)">-</button>
+                                        <span class="count_span" id="count_reduced">0</span>
+                                        <button onclick="changeCount('reduced', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_reduced">0,00 €</td>
+								</tr>
+								</tr>
+								<tr>
+									<td class="td1">Familienticket (2 Erwachsene + bis zu 4 Kinder)</td>
+									<td class="td2">35,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('family', -1)">-</button>
+                                        <span class="count_span" id="count_family">0</span>
+                                        <button onclick="changeCount('family', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_family">0,00 €</td>
+								</tr>
+								</tr>
+							</tbody>
+						</table>
+						<h2>Gruppentickets (ab 10 Personen)</h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1">Kategorie</th>
+									<th class="th2">Preise</th>
+									<th class="th3">Anzahl</th>
+                                    <th class="th4">Summe</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="td1">Erwachsene</td>
+									<td class="td2">12,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gAdult', -1)">-</button>
+                                        <span class="count_span" id="count_gAdult">0</span>
+                                        <button onclick="changeCount('gAdult', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_gAdult">0,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Kinder</td>
+									<td class="td2">6,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gChild', -1)">-</button>
+                                        <span class="count_span" id="count_gChild">0</span>
+                                        <button onclick="changeCount('gChild', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_gChild">0,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Schulklassen</td>
+									<td class="td2">1 kostenlose Begleitperson pro 10 Kinder</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gSchool', -1)">-</button>
+                                        <span class="count_span" id="count_gSchool">0</span>
+                                        <button onclick="changeCount('gSchool', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_gSchool">0,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Aufpreis Aquarium</td>
+									<td class="td2">4,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gAquarium', -1)">-</button>
+                                        <span class="count_span" id="count_gAquarium">0</span>
+                                        <button onclick="changeCount('gAquarium', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_gAquarium">0,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Aufpreis Gondoletta*</td>
+									<td class="td2">7,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gGondoletta', -1)">-</button>
+                                        <span class="count_span" id="count_gGondoletta">0</span>
+                                        <button onclick="changeCount('gGondoletta', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_gGondoletta">0,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Aufpreis Aquarium + Gondoletta*</td>
+									<td class="td2">11,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gAquariumGondoletta', -1)">-</button>
+                                        <span class="count_span" id="count_gAquariumGondoletta">0</span>
+                                        <button onclick="changeCount('gAquariumGondoletta', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_gAquariumGondoletta">0,00 €</td>
+								</tr>
+							</tbody>
+						</table>
+						<h2>Kombitickets</h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1">Kategorie</th>
+									<th class="th2">Preise</th>
+									<th class="th3">Anzahl</th>
+                                    <th class="th4">Summe</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="td1">Erwachsene (Zoo + Aquarium + Gondoletta*)</td>
+									<td class="td2">25,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('kAdult', -1)">-</button>
+                                        <span class="count_span" id="count_kAdult">0</span>
+                                        <button onclick="changeCount('kAdult', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_kAdult">0,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Kinder (Zoo + Aquarium + Gondoletta*)</td>
+									<td class="td2">17,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('kChild', -1)">-</button>
+                                        <span class="count_span" id="count_kChild">0</span>
+                                        <button onclick="changeCount('kChild', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_kChild">0,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Ermäßigt (Zoo + Aquarium + Gondoletta*)</td>
+									<td class="td2">19,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('kReduced', -1)">-</button>
+                                        <span class="count_span" id="count_kReduced">0</span>
+                                        <button onclick="changeCount('kReduced', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_kReduced">0,00 €</td>
+								</tr>
+							</tbody>
+						</table>
+						<h2>Ticket Erweiterung</h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1">Kategorie</th>
+									<th class="th2">Preise</th>
+									<th class="th3">Anzahl</th>
+                                    <th class="th4">Summe</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="td1">Aquarium pro Person</td>
+									<td class="td2">6,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('aquarium', -1)">-</button>
+                                        <span class="count_span" id="count_aquarium">0</span>
+                                        <button onclick="changeCount('aquarium', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_aquarium">0,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Gondoletta* pro Person</td>
+									<td class="td2">9,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gondoletta', -1)">-</button>
+                                        <span class="count_span" id="count_gondoletta">0</span>
+                                        <button onclick="changeCount('gondoletta', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_gondoletta">0,00 €</td>
+								</tr>
+
+								<tr>
+									<td class="td1">Führungen pro Gruppe (online/telefonisch buchbar)</td>
+									<td class="td2">120,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('excursion', -1)">-</button>
+                                        <span class="count_span" id="count_excursion">0</span>
+                                        <button onclick="changeCount('excursion', 1)">+</button>
+                                    </td>
+                                    <td class="td4" id="total_excursion">0,00 €</td>
+								</tr>
+
+							</tbody>
+						</table>
+						<h2>Gesamt</h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1">Tickets</th>
+									<th class="th2">Anzahl</th>
+									<th class="th3">Summe</th>
+								</tr>
+							</thead>
+							<tbody id="ticket-tbody">
+								<tr id="total-row">
+									<td class="td1"><strong>Gesamt</strong></td>
+                                    <td id="total_count">0</td>
+									<td class="td2" id="total_price">0,00 €</td>
+								</tr>
+							</tbody>
+						</table>                         
+						<p>*Gondoletta nur während der Saison verfügbar.</p>						
+                    </div>
+                    <div class="content" id="jahrestickets" style="display: none;">
+						<h2>Jahreskarten</h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1">Kategorie</th>
+									<th class="th2">Preise</th>
+									<th class="th3">Anzahl</th>
+                                    <th class="th4">Summe</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="td1">Erwachsene</td>
+									<td class="td2">45,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Kinder</td>
+									<td class="td2">25,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Ermäßigt</td>
+									<td class="td2">40,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Kombi-Erwachsene (Zoo + Aquarium)</td>
+									<td class="td2">60,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Kombi-Kinder (Zoo + Aquarium)</td>
+									<td class="td2">40,00 €</td>
+								</tr>
+								<tr>
+									<td class="td1">Kombi-Ermäßigt (Zoo + Aquarium)</td>
+									<td class="td2">55,00 €</td>
+								</tr>
+							</tbody>
+						</table>
+						<h2>Gesamt</h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1">Kategorie</th>
+									<th class="th2">Preise</th>
+									<th class="th3">Anzahl T.</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="td1">Summe</td>
+									<td class="td2">0,00 €</td>
+								</tr>
+							</tbody>
+						</table>                        					
+                    </div>
+                </div>    
+            </div>
+        </div>
+        <div id="bottombar">  <!--Fußzeile-->
+            <div id="grid6">
+                <p>© 2034 Zoo Tierstadt - Alle Rechte vorbehalten. <br>
+                Besuchen Sie uns täglich und erleben Sie die faszinierende Welt der modernen Tiere hautnah.<br>
+
+                <a href="impressum.html">Impressum</a> | <a href="datenschutz.html">Datenschutz</a> | <a href="agb.html">AGB</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="tabs.js"></script>
+    <script src="zaehlen2.js"></script>
+</body>
+</html>

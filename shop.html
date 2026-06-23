@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="zoo.css">
+    <title>Zoopark</title>
+</head>
+<body>
+    <div id="app">
+        <div id="topbar"> <!--Kopfzeile-->
+            <div id="grid1">
+				<button id="toggleLanguage" data-i18n="languageLabel"></button>
+                <h2><span id="headTop" data-i18n="headTop"></span></h2>
+            </div>
+        </div>
+        <div id="sidebar"> <!--Navigation links vertikal-->
+            <div id="grid2">
+                <h2 id="headNav">Navigation</h2>
+                <nav>
+                    <p><a id="startseite" data-i18n="startseite" href="zoo_tierstadt.html"></a></p>
+                    <p><a id="besuch" data-i18n="besuch" href="besuch.html"></a></p>
+                    <p><a id="tiere" data-i18n="tiere" href="tiere.html"></a></p>
+                    <p><a id="veranstaltungen" data-i18n="veranstaltungen" href="veranstaltungen.html"></a></p>
+                    <p><a id="familie" data-i18n="familie" href="schule.html"></a></p>
+                </nav>
+            </div>
+            <div id="grid3">
+                <nav>
+                    <p><a id="gondoletta" data-i18n="gondoletta" href="gondoletta.html"></a></p>
+                    <p><a id="artenschutz" data-i18n="artenschutz" href="artenschutz.html"></a></p>
+                    <p><a id="gastro" data-i18n="gastro" href="gastro.html"></a></p>
+                    <p><a id="newslatter" data-i18n="newslatter" href="newslatter.html"></a></p>
+                    <p><a id="karriere" data-i18n="karriere" href="karriere.html"></a></p>
+                    <p><a id="barriere" data-i18n="barriere" href="barriere.html"></a></p>
+                </nav>
+            </div>
+            <div id="grid4" >
+                <a id="anfahrtBild" href="https://www.google.com/maps/place/Bielefeld/@52.0143504,8.1909749,10z/data=!3m1!4b1!4m6!3m5!1s0x47ba3d11e19b19f3:0x4c3fb5726cc7c7ce!8m2!3d52.0220924!4d8.5278764!16zL20vMDE4bTk4?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D"></a>
+                <h3><a  id="kontakt" data-i18n="kontakt" href="kontakt.html"></a></h3>
+                <br><h3 id="oeffnung" data-i18n="oeffnung"></h3>
+                <p><span id="wochenzeitEins" data-i18n="wochenzeitEins"></span><br>
+                <span id="wochenzeitZwei" data-i18n="wochenzeitZwei"></span></p></a>
+            </div>
+        </div>
+        <div id="mainbar"> <!--Haupttext rechts-->
+            <div id="gridShop">
+                <h1 id="headMainEins" data-i18n="headMainEins">Ticketshop</h1>
+                <div class="ticket-container">
+                    <div class="titles">
+                        <h3 class="title active" data-target="tagestickets" id="headMainZwei" data-i18n="headMainZwei"></h3>
+                        <h3 class="title" data-target="jahrestickets" id="headMainDrei" data-i18n="headMainDrei"></h3>
+						<h3 class="title" data-target="warenkorb" id="headMainVier" data-i18n="headMainVier"></h3>
+                    </div>
+                    <div class="content" id="tagestickets">
+						<h2 id="headTag" data-i18n="headTag"></h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1" id="tagKat" data-i18n="tagKat"></th>
+									<th class="th2" id="tagPr" data-i18n="tagPr"></th>
+									<th class="th3" id="tagAnz" data-i18n="tagAnz"></th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="td1" id="tagErw" data-i18n="tagErw"></td>
+									<td class="td2">15,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('adult', -1)">-</button>
+                                        <span class="count_span" id="count_adult">0</span>
+                                        <button onclick="changeCount('adult', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="tagKin" data-i18n="tagKin"></td>
+									<td class="td2">7,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('child', -1)">-</button>
+                                        <span class="count_span" id="count_child">0</span>
+                                        <button onclick="changeCount('child', 1)">+</button>
+                                    </td>
+								</tr>
+								</tr>
+								<tr>
+									<td class="td1" id="tagKindU" data-i18n="tagKindU"></td>
+									<td class="td2" id="tagKindUPr" data-i18n="tagKindUPr"></td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('child_free', -1)">-</button>
+                                        <span class="count_span" id="count_child_free">0</span>
+                                        <button onclick="changeCount('child_free', 1)">+</button>
+                                    </td>
+								</tr>
+								</tr>
+								<tr>
+									<td class="td1" id="tagErm" data-i18n="tagErm"></td>
+									<td class="td2">9,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('reduced', -1)">-</button>
+                                        <span class="count_span" id="count_reduced">0</span>
+                                        <button onclick="changeCount('reduced', 1)">+</button>
+                                    </td>
+								</tr>
+								</tr>
+								<tr>
+									<td class="td1" id="tagFam" data-i18n="tagFam"></td>
+									<td class="td2">35,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('family', -1)">-</button>
+                                        <span class="count_span" id="count_family">0</span>
+                                        <button onclick="changeCount('family', 1)">+</button>
+                                    </td>
+								</tr>
+								</tr>
+							</tbody>
+						</table>
+						<h2 id="headGrp" data-i18n="headGrp"></h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1" id="grpKat" data-i18n="grpKat"></th>
+									<th class="th2" id="grpPr" data-i18n="grpPr"></th>
+									<th class="th3" id="grpAnz" data-i18n="grpAnz"></th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="td1" id="grpErw" data-i18n="grpErw"></td>
+									<td class="td2">12,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gAdult', -1)">-</button>
+                                        <span class="count_span" id="count_gAdult">0</span>
+                                        <button onclick="changeCount('gAdult', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="grpKin" data-i18n="grpKin"></td>
+									<td class="td2">6,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gChild', -1)">-</button>
+                                        <span class="count_span" id="count_gChild">0</span>
+                                        <button onclick="changeCount('gChild', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="grpSchule" data-i18n="grpSchule"></td>
+									<td class="td2" id="grpSchulePr" data-i18n="grpSchulePr"></td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gSchool', -1)">-</button>
+                                        <span class="count_span" id="count_gSchool">0</span>
+                                        <button onclick="changeCount('gSchool', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="grpAqua" data-i18n="grpAqua"></td>
+									<td class="td2">4,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gAquarium', -1)">-</button>
+                                        <span class="count_span" id="count_gAquarium">0</span>
+                                        <button onclick="changeCount('gAquarium', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="grpGond" data-i18n="grpGond"></td>
+									<td class="td2">7,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gGondoletta', -1)">-</button>
+                                        <span class="count_span" id="count_gGondoletta">0</span>
+                                        <button onclick="changeCount('gGondoletta', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="grpAquaGond" data-i18n="grpAquaGond"></td>
+									<td class="td2">11,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gAquariumGondoletta', -1)">-</button>
+                                        <span class="count_span" id="count_gAquariumGondoletta">0</span>
+                                        <button onclick="changeCount('gAquariumGondoletta', 1)">+</button>
+                                    </td>
+								</tr>
+							</tbody>
+						</table>
+						<h2 id="headKombi" data-i18n="headKombi"></h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1" id="kombiKat" data-i18n="kombiKat"></th>
+									<th class="th2" id="kombiPr" data-i18n="kombiPr"></th>
+									<th class="th3" id="kombiAnz" data-i18n="kombiAnz"></th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="td1" id="kombiErw" data-i18n="kombiErw"></td>
+									<td class="td2">25,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('kAdult', -1)">-</button>
+                                        <span class="count_span" id="count_kAdult">0</span>
+                                        <button onclick="changeCount('kAdult', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="kombiKin" data-i18n="kombiKin"></td>
+									<td class="td2">17,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('kChild', -1)">-</button>
+                                        <span class="count_span" id="count_kChild">0</span>
+                                        <button onclick="changeCount('kChild', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="kombiErm" data-i18n="kombiErm"></td>
+									<td class="td2">19,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('kReduced', -1)">-</button>
+                                        <span class="count_span" id="count_kReduced">0</span>
+                                        <button onclick="changeCount('kReduced', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="kombiFam" data-i18n="kombiFam"></td>
+									<td class="td2">45,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('kFamily', -1)">-</button>
+                                        <span class="count_span" id="count_kFamily">0</span>
+                                        <button onclick="changeCount('kFamily', 1)">+</button>
+                                    </td>
+								</tr>
+							</tbody>
+						</table>
+						<h2 id="headTErw" data-i18n="headTErw"></h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1" id="tErwKat" data-i18n="tErwKat"></th>
+									<th class="th2" id="tErwPr" data-i18n="tErwPr"></th>
+									<th class="th3" id="tErwAnz" data-i18n="tErwAnz"></th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="td1" id="tErwAqua" data-i18n="tErwAqua"></td>
+									<td class="td2">6,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('aquarium', -1)">-</button>
+                                        <span class="count_span" id="count_aquarium">0</span>
+                                        <button onclick="changeCount('aquarium', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="tErwGond" data-i18n="tErwGond"></td>
+									<td class="td2">9,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('gondoletta', -1)">-</button>
+                                        <span class="count_span" id="count_gondoletta">0</span>
+                                        <button onclick="changeCount('gondoletta', 1)">+</button>
+                                    </td>
+								</tr>
+
+								<tr>
+									<td class="td1" id="tErwfueh" data-i18n="tErwfueh"></td>
+									<td class="td2">120,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('excursion', -1)">-</button>
+                                        <span class="count_span" id="count_excursion">0</span>
+                                        <button onclick="changeCount('excursion', 1)">+</button>
+                                    </td>
+								</tr>
+							</tbody>
+						</table>
+						<h2 id="monthTitle"></h2>
+						<div class="monthControls">
+							<button id="toggleWeekstart"></button>
+							<div id="arrowButtons">
+								<button id="prevMonth"></button>
+								<button id="nextMonth"></button>
+							</div>
+						</div>
+						<div class="calendar" id="calendar">
+							<div id="calendarWeekdays"></div>
+							<div id="calendarDays"></div>
+						</div>
+						<br>
+						<p id="absatzEins" data-i18n="absatzEins">*Gondoletta nur während der Saison verfügbar.</p>
+                    </div>
+                    <div class="content" id="jahrestickets" style="display: none;">
+						<h2 id="headJahr" data-i18n="headJahr"></h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1" id="jahrKat" data-i18n="jahrKat"></th>
+									<th class="th2" id="jahrPr" data-i18n="jahrPr"></th>
+									<th class="th3" id="jahrAnz" data-i18n="jahrAnz"></th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="td1" id="jahrErw" data-i18n="jahrErw"></td>
+									<td class="td2">55,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('yAdult', -1)">-</button>
+                                        <span class="count_span" id="count_yAdult">0</span>
+                                        <button onclick="changeCount('yAdult', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="jahrKin" data-i18n="jahrKin"></td>
+									<td class="td2">32,50 €</td>                                    <td class="td3">
+                                        <button onclick="changeCount('yChild', -1)">-</button>
+                                        <span class="count_span" id="count_yChild">0</span>
+                                        <button onclick="changeCount('yChild', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="jahrErm" data-i18n="jahrErm"></td>
+									<td class="td2">38,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('yReduced', -1)">-</button>
+                                        <span class="count_span" id="count_yReduced">0</span>
+                                        <button onclick="changeCount('yReduced', 1)">+</button>
+                                    </td>
+								</tr>								
+								<tr>
+									<td class="td1" id="jahrFam" data-i18n="jahrFam"></td>
+									<td class="td2">115,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('yFamily', -1)">-</button>
+                                        <span class="count_span" id="count_yFamily">0</span>
+                                        <button onclick="changeCount('yFamily', 1)">+</button>
+                                    </td>
+								</tr>
+								<tr>
+									<td class="td1" id="jahrKErw" data-i18n="jahrKErw"></td>
+									<td class="td2">85,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('yKAdult', -1)">-</button>
+                                        <span class="count_span" id="count_yKAdult">0</span>
+                                        <button onclick="changeCount('yKAdult', 1)">+</button>
+                                    </td>
+								</tr>
+								</tr>
+									<td class="td1" id="jahrKKin" data-i18n="jahrKKin"></td>
+									<td class="td2">62,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('yKChild', -1)">-</button>
+                                        <span class="count_span" id="count_yKChild">0</span>
+                                        <button onclick="changeCount('yKChild', 1)">+</button>
+                                    </td>
+								</tr>
+								</tr>
+									<td class="td1" id="jahrKErm" data-i18n="jahrKErm"></td>
+									<td class="td2">68,50 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('yKReduced', -1)">-</button>
+                                        <span class="count_span" id="count_yKReduced">0</span>
+                                        <button onclick="changeCount('yKReduced', 1)">+</button>
+                                    </td>
+								</tr>
+								</tr>
+									<td class="td1" id="jahrKFam" data-i18n="jahrKFam"></td>
+									<td class="td2">145,00 €</td>
+                                    <td class="td3">
+                                        <button onclick="changeCount('yKFamily', -1)">-</button>
+                                        <span class="count_span" id="count_yKFamily">0</span>
+                                        <button onclick="changeCount('yKFamily', 1)">+</button>
+                                    </td>
+								</tr>
+							</tbody>
+						</table>
+						<p id="absatzZwei" data-i18n="absatzZwei"></p>                  					
+                    </div>
+                    <div class="content" id="warenkorb" style="display: none;">
+						<h2 id="headWk" data-i18n="headWk"></h2>
+						<table>
+							<thead>
+								<tr>
+									<th class="th1" id="wkTick" data-i18n="wkTick"></th>
+									<th class="th2" id="wKAnz" data-i18n="wkAnz"></th>
+									<th class="th3" id="wkSum" data-i18n="wkSum"></th>
+								</tr>
+							</thead>
+							<tbody id="ticket-tbody">
+								<tr id="total-row">
+									<td class="td1"><strong id="wkGs" data-i18n="wkGs"></strong></td>
+                                    <td class="td3" id="total_count">0</td>
+									<td class="td2" id="total_price">0,00 €</td>
+								</tr>
+							</tbody>
+						</table>
+						<p id="selectedDate"></p>
+						<button id="bestellbutton"><a href="https:\\www.google.com" id="wkBest" data-i18n="wkBest"></a></button>
+						<p id="absatzDrei" data-i18n="absatzDrei"></p>
+					</div>
+                </div>    
+            </div>
+        </div>
+        <div id="bottombar">  <!--Fußzeile-->
+            <div id="grid6">
+                <p id="fusszeile" data-i18n="fusszeile"></p>
+                <p><a id="impressum" data-i18n="impressum" href="impressum.html"></a> | 
+                    <a id="datenschutz" data-i18n="datenschutz" href="datenschutz.html"></a> | 
+                    <a id="agb" data-i18n="agb" href="agb.html"></a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="tabs.js"></script>
+	<script src="zaehlen.js"></script>
+	<script src="spracheShopCalendar.js"></script>
+<!--    <script src="zaehlen.js"></script>
+	<script src="spracheShop_calendar.js"></script>-->
+</body>
+</html>

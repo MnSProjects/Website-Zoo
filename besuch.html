@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="zoo.css">
+    <title>Zoopark</title>
+</head>
+<body>
+    <div id="app">
+        <div id="topbar"> <!--Kopfzeile-->
+            <div id="grid1">
+				<button id="toggleLanguage" data-i18n="languageLabel"></button>
+                <h2><span id="headTop" data-i18n="headTop"></span></h2>
+            </div>
+        </div>
+        <div id="sidebar"> <!--Navigation links vertikal-->
+            <div id="grid2">
+                <h2 id="headNav">Navigation</h2>
+                <nav>
+                    <p><a id="startseite" data-i18n="startseite" href="zoo_tierstadt.html"></a></p>
+                    <p><a id="besuch" data-i18n="besuch" href="besuch.html"></a></p>
+                    <p><a id="tiere" data-i18n="tiere" href="tiere.html"></a></p>
+                    <p><a id="veranstaltungen" data-i18n="veranstaltungen" href="veranstaltungen.html"></a></p>
+                    <p><a id="familie" data-i18n="familie" href="schule.html"></a></p>
+                </nav>
+            </div>
+            <div id="grid3">
+                <nav>
+                    <p><a id="gondoletta" data-i18n="gondoletta" href="gondoletta.html"></a></p>
+                    <p><a id="artenschutz" data-i18n="artenschutz" href="artenschutz.html"></a></p>
+                    <p><a id="gastro" data-i18n="gastro" href="gastro.html"></a></p>
+                    <p><a id="newslatter" data-i18n="newslatter" href="newslatter.html"></a></p>
+                    <p><a id="karriere" data-i18n="karriere" href="karriere.html"></a></p>
+                    <p><a id="barriere" data-i18n="barriere" href="barriere.html"></a></p>
+                </nav>
+            </div>
+            <div id="grid4" >
+                <a id="anfahrtBild" href="https://www.google.com/maps/place/Bielefeld/@52.0143504,8.1909749,10z/data=!3m1!4b1!4m6!3m5!1s0x47ba3d11e19b19f3:0x4c3fb5726cc7c7ce!8m2!3d52.0220924!4d8.5278764!16zL20vMDE4bTk4?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D"></a>
+                <h3><a  id="kontakt" data-i18n="kontakt" href="kontakt.html"></a></h3>
+                <br><h3 id="oeffnung" data-i18n="oeffnung"></h3>
+                <p><span id="wochenzeitEins" data-i18n="wochenzeitEins"></span><br>
+                <span id="wochenzeitZwei" data-i18n="wochenzeitZwei"></span></p></a>
+            </div>
+        </div>
+        <div id="mainbar"> <!--Haupttext rechts-->
+            <div id="gridBesuch">
+                <h1 id="headMain" data-i18n="headMain"></h1>
+                <p><a href="shop.html" id="shoplink" data-i18n="shoplink"></a></p>
+                <h2 id="headTag" data-i18n="headTag"></h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="th1" id="tagKat" data-i18n="tagKat"></th>
+                            <th class="th2" id="tagPr" data-i18n="TagPr"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="td1" id="tagErw" data-i18n="tagErw"></td>
+                            <td class="td2">15,00 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="tagKin" data-i18n="tagKin"></td>
+                            <td class="td2">7,50 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="tagKindU" data-i18n="tagKindU"></td>
+                            <td class="td2" id="tagKindUPr" data-i18n="tagKindUPr"></td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="tagErm" data-i18n="tagErm"></td>
+                            <td class="td2">9,50 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="tagFam" data-i18n="tagFam"></td>
+                            <td class="td2">35,00 €</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <h2 id="headGrp" data-i18n="headGrp"></h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="th1" id="grpKat" data-i18n="grpKat"></th>
+                            <th class="th2" id="grpPr" data-i18n="grpPr"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="td1" id="grpErw" data-i18n="grpErw"></td>
+                            <td class="td2">12,50 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="grpKin" data-i18n="grpKin"></td>
+                            <td class="td2">6,00 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="grpSchule" data-i18n="grpSchule"></td>
+                            <td class="td2" id="grpSchulePr" data-i18n="grpSchulePr"></td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="grpAqua" data-i18n="grpAqua"></td>
+                            <td class="td2">4,50 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="grpGond" data-i18n="grpGond"></td>
+                            <td class="td2">7,00 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="grpAquaGond" data-i18n="grpAquaGond"></td>
+                            <td class="td2">11,50 €</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <h2 id="headKombi" data-i18n="headKombi"></h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="th1" id="kombiKat" data-i18n="kombiKat"></th>
+                            <th class="th2" id="kombiPr" data-i18n="kombiPr"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="td1" id="kombiErw" data-i18n="kombiErw"></td>
+                            <td class="td2">25,00 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="kombiKin" data-i18n="kombiKin"></td>
+                            <td class="td2">17,50 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="kombiErm" data-i18n="kombiErm"></td>
+                            <td class="td2">19,50 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="kombiFam" data-i18n="kombiFam"></td>
+                            <td class="td2">45,00 €</td>
+                        </tr>
+                    </tbody>
+                </table>                
+                <h2 id="headJahr" data-i18n="headJahr"></h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="th1" id="jahrKat" data-i18n="jahrKat"></th>
+                            <th class="th2" id="jahrPr" data-i18n="jahrPr"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="td1" id="jahrErw" data-i18n="jahrErw"></td>
+                            <td class="td2">55,00 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="jahrKin" data-i18n="jahrKin"></td>
+                            <td class="td2">32,50 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="jahrErm" data-i18n="jahrErm"></td>
+                            <td class="td2">38,50 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="jahrFam" data-i18n="jahrFam"></td>
+                            <td class="td2">115,00 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="jahrKErw" data-i18n="jahrKErw"></td>
+                            <td class="td2">85,00 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="jahrKKin" data-i18n="jahrKKin"></td>
+                            <td class="td2">62,50 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="jahrKErm" data-i18n="jahrKErm"></td>
+                            <td class="td2">68,50 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="jahrKFam" data-i18n="jahrKFam"></td>
+                            <td class="td2">145,00 €</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <h2 id="headServ" data-i18n="headServ"></h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="th1" id="servKat" data-i18n="servKat"></th>
+                            <th class="th2" id="servPr" data-i18n="servPr"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="td1" id="servAqua" data-i18n="servAqua"></td>
+                            <td class="td2">6,50 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="servGond" data-i18n="servGond"></td>
+                            <td class="td2">9,00 €</td>
+                        </tr>
+                        <tr>
+                            <td class="td1" id="servfueh" data-i18n="servfueh"></td>
+                            <td class="td2">120 €</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p id="absatzEins" data-i18n="absatzEins"></p>
+            </div>
+        </div>
+        <div id="bottombar">  <!--Fußzeile-->
+            <div id="grid6">
+                <p id="fusszeile" data-i18n="fusszeile"></p>
+                <p><a id="impressum" data-i18n="impressum" href="impressum.html"></a> | 
+                    <a id="datenschutz" data-i18n="datenschutz" href="datenschutz.html"></a> | 
+                    <a id="agb" data-i18n="agb" href="agb.html"></a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="spracheBesuch.js"></script>
+</body>
+</html>

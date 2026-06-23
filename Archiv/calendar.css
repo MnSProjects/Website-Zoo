@@ -1,0 +1,115 @@
+#monthTitle {
+  position: relative;
+  border: 3px dotted rgba(73, 199, 73, 0.76);
+  inline-size: 36%;
+  transform: translateX(87%);
+  text-align: center;
+  font-size: 300%;
+  color: #bd0000a2;
+  margin: 0 0 1% 0;
+}
+
+.monthControls {
+  position: relative;
+  display: flex;
+
+}
+
+.monthControls button {
+  position: relative;
+  background-color: #fffd9c73;
+  cursor: pointer;
+}
+
+#toggleWeekstart {
+position: fixed;
+left: 11.6%;
+}
+
+#prevMonth {
+  position: fixed;
+  left: 42%;
+  width: 10vw;
+  transform: translateX(-42%);
+}
+
+#nextMonth {
+  position: fixed;
+  left: 58%;
+  width: 10vw;
+  transform: translateX(-58%);
+}
+
+#toggleLanguage {
+  position: fixed;
+  right: 11.6%;
+}
+
+.calendar {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1%;
+  margin: 3% 0 0 10%;
+  min-width: 10%;
+  max-width: 80%;
+  min-height: 10%;
+  max-height: 80%;
+}
+
+.weekday {
+  position: relative;
+  font-weight: 700;
+  border: 0.12em solid #000;
+  padding: 1%;
+  background: #245a7494;
+  text-align: center;
+  border-radius: 15%;
+}
+
+.day {
+  position: relative;
+  min-height: 8vh;
+  border: 0.12em solid #000;
+  padding: 1%;
+  background: #ffffffb0;
+  box-sizing: border-box;
+  user-select: none;
+  border-radius: 7%;
+}
+
+.dayToday {
+  border: 0.22em solid #2ed40d;
+  background: #ffd67e;
+}
+
+.dayWeekend {
+  border: 0.18em solid #000000;
+  background: #b6c9c4b7;
+}
+
+.dayEmpty {
+  border: 0.12em solid transparent;
+  background: transparent;
+}
+
+.daySelected {
+  outline: 0.22em solid #7b00ff;
+  background: #e6d9ff;
+}
+
+#calendarDays {
+  display: contents;
+}
+
+#calendarWeekdays {
+  display: contents;
+}
+
+#selectedDate {
+  position: relative;
+  color: #a80000;
+  margin-top: 4%;
+  left: 10%;
+  font-weight: 700
+}

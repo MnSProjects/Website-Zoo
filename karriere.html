@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="zoo.css">
+    <title>Zoopark</title>
+</head>
+<body>
+    <div id="app">
+        <div id="topbar"> <!--Kopfzeile-->
+            <div id="grid1">
+				<button id="toggleLanguage" data-i18n="languageLabel"></button>
+                <h2><span id="headTop" data-i18n="headTop"></span></h2>
+            </div>
+        </div>
+        <div id="sidebar"> <!--Navigation links vertikal-->
+            <div id="grid2">
+                <h2 id="headNav">Navigation</h2>
+                <nav>
+                    <p><a id="startseite" data-i18n="startseite" href="zoo_tierstadt.html"></a></p>
+                    <p><a id="besuch" data-i18n="besuch" href="besuch.html"></a></p>
+                    <p><a id="tiere" data-i18n="tiere" href="tiere.html"></a></p>
+                    <p><a id="veranstaltungen" data-i18n="veranstaltungen" href="veranstaltungen.html"></a></p>
+                    <p><a id="familie" data-i18n="familie" href="schule.html"></a></p>
+                </nav>
+            </div>
+            <div id="grid3">
+                <nav>
+                    <p><a id="gondoletta" data-i18n="gondoletta" href="gondoletta.html"></a></p>
+                    <p><a id="artenschutz" data-i18n="artenschutz" href="artenschutz.html"></a></p>
+                    <p><a id="gastro" data-i18n="gastro" href="gastro.html"></a></p>
+                    <p><a id="newslatter" data-i18n="newslatter" href="newslatter.html"></a></p>
+                    <p><a id="karriere" data-i18n="karriere" href="karriere.html"></a></p>
+                    <p><a id="barriere" data-i18n="barriere" href="barriere.html"></a></p>
+                </nav>
+            </div>
+            <div id="grid4" >
+                <a id="anfahrtBild" href="https://www.google.com/maps/place/Bielefeld/@52.0143504,8.1909749,10z/data=!3m1!4b1!4m6!3m5!1s0x47ba3d11e19b19f3:0x4c3fb5726cc7c7ce!8m2!3d52.0220924!4d8.5278764!16zL20vMDE4bTk4?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D"></a>
+                <h3><a  id="kontakt" data-i18n="kontakt" href="kontakt.html"></a></h3>
+                <br><h3 id="oeffnung" data-i18n="oeffnung"></h3>
+                <p><span id="wochenzeitEins" data-i18n="wochenzeitEins"></span><br>
+                <span id="wochenzeitZwei" data-i18n="wochenzeitZwei"></span></p></a>
+            </div>
+        </div>
+        <div id="mainbar"> <!--Haupttext rechts-->
+            <div id="gridKarriere">
+                <h1 id="headMain" data-i18n="headMain"></h1>
+                <div class="karriere-container">
+                        <div class="titlesKarriere">
+                        <h3 class="titleKarriere active" data-target="benefits" id="headB" data-i18n="headB"></h3>
+                        <h3 class="titleKarriere" data-target="jobangebote" id="headJ" data-i18n="headJ"></h3>
+                        <h3 class="titleKarriere" data-target="ausbildung" id="headA" data-i18n="headA"></h3>
+						<h3 class="titleKarriere" data-target="studenten" id="headS" data-i18n="headS"></h3>
+                        <h3 class="titleKarriere" data-target="freiwilligendienste" id="headMF" data-i18n="headF"></h3>
+                        <h3 class="titleKarriere" data-target="praktika" id="headP" data-i18n="headP"></h3>
+                    </div>
+                    <div class="contentKarriere" id="benefits">
+                        <p id="absatzBEins" data-i18n="absatzBEins"></p>
+                        <h4 id="headBEins" data-i18n="headBEins"></h4> 
+                        <p id="absatzBZwei" data-i18n="absatzBZwei"></p>
+                        <h4 id="headBZwei" data-i18n="headBZwei"></h4> 
+                        <p id="absatzBDrei" data-i18n="absatzBDrei"></p>
+                        <h4 id="headBDrei" data-i18n="headBDrei"></h4> 
+                        <p id="absatzBVier" data-i18n="absatzBVier"></p>
+                        <h4 id="headBVier" data-i18n="headBVier"></h4> 
+                        <p id="absatzBFuenf" data-i18n="absatzBFuenf"></p>
+                        <h4 id="headBFuenf" data-i18n="headBFuenf"></h4> 
+                        <p id="absatzBSechs" data-i18n="absatzBSechs"></p>
+                        <h4 id="headBSechs" data-i18n="headBSechs"></h4> 
+                        <p id="absatzBSieben" data-i18n="absatzBSieben"></p>
+                        <h4 id="headBSieben" data-i18n="headBSieben"></h4> 
+                        <p id="absatzBAcht" data-i18n="absatzBAcht"></p>
+                    </div>
+                    <div class="contentKarriere" id="jobangebote" style="display: none;">
+                        <p id="absatzJEins" data-i18n="absatzJEins"></p>
+                        <h4 id="headJEins" data-i18n="headJEins"></h4> 
+                        <p id="absatzJZwei" data-i18n="absatzJZwei"></p> 
+                        <p id="absatzJDrei" data-i18n="absatzJDrei"></p> 
+                        <p id="absatzJVier" data-i18n="absatzJVier"></p> 
+                        <p id="absatzJFuenf" data-i18n="absatzJFuenf"></p>
+                        <h4 id="headJZwei" data-i18n="headJZwei"></h4>  
+                        <p id="absatzJSechs" data-i18n="absatzJSechs"></p> 
+                        <p id="absatzJSieben" data-i18n="absatzJSieben"></p>
+                        <p id="absatzJAcht" data-i18n="absatzJAcht"></p> 
+                        <p id="absatzJNeun" data-i18n="absatzJNeun"></p>
+                        <h4 id="headJDrei" data-i18n="headJDrei"></h4>  
+                        <p id="absatzJZehn" data-i18n="absatzJZehn"></p> 
+                        <p id="absatzJElf" data-i18n="absatzJElf"></p>
+                        <p id="absatzJZwoelf" data-i18n="absatzJZwoelf"></p>
+                        <p id="absatzJDreizehn" data-i18n="absatzJDreizehn"></p>
+                    </div>
+                    <div class="contentKarriere" id="ausbildung" style="display: none;">
+                        <p id="absatzAEins" data-i18n="absatzAEins"></p>
+                        <h4 id="headAEins" data-i18n="headAEins"></h4> 
+                        <p id="absatzAZwei" data-i18n="absatzAZwei"></p> 
+                        <p id="absatzADrei" data-i18n="absatzADrei"></p> 
+                        <p id="absatzAVier" data-i18n="absatzAVier"></p>
+                        <p id="absatzAFuenf" data-i18n="absatzAFuenf"></p>
+                        <p id="absatzASechs" data-i18n="absatzASechs"></p>
+                        <p id="absatzASieben" data-i18n="absatzASieben"></p>
+                        <h4 id="headAAcht" data-i18n="headAZwei"></h4>
+                        <p id="absatzAAcht" data-i18n="absatzAAcht"></p>
+                        <p id="absatzANeun" data-i18n="absatzANeun"></p> 
+                        <p id="absatzAZehn" data-i18n="absatzAZehn"></p> 
+                        <p id="absatzAElf" data-i18n="absatzAElf"></p>
+                        <p id="absatzAZwoelf" data-i18n="absatzAZwoelf"></p>
+                        <p id="absatzADreizehn" data-i18n="absatzADreizehn"></p>
+                    </div>
+                    <div class="contentKarriere" id="studenten" style="display: none;">
+                        <h4 id="headSEins" data-i18n="headSEins"></h4> 
+                        <p id="absatzSEins" data-i18n="absatzSEins"></p>
+                        <p id="absatzSZwei" data-i18n="absatzSZwei"></p> 
+                        <p id="absatzSDrei" data-i18n="absatzSDrei"></p>
+                        <ul> 
+                            <li id="absatzSVier" data-i18n="absatzSVier"></li>
+                            <li id="absatzSFuenf" data-i18n="absatzSFuenf"></li>
+                            <li id="absatzSSechs" data-i18n="absatzSSechs"></li>
+                            <li id="absatzSSieben" data-i18n="absatzSSieben"></li>
+                        </ul>
+                        <p id="absatzSAcht" data-i18n="absatzSAcht"></p>
+                        <ul> 
+                            <li id="absatzSNeun" data-i18n="absatzSNeun"></li> 
+                            <li id="absatzSZehn" data-i18n="absatzSZehn"></li>
+                        </ul>
+                        <p id="absatzSElf" data-i18n="absatzSElf"></p>
+                        <ul>
+                            <li id="absatzSZwoelf" data-i18n="absatzSZwoelf"></li>
+                            <li id="absatzSDreizehn" data-i18n="absatzSDreizehn"></li>
+                            <li id="absatzSVierzehn" data-i18n="absatzSVierzehn"></li>
+                        </ul>
+                        <h4 id="headSZwei" data-i18n="headSZwei"></h4> 
+                        <p id="absatzSSEins" data-i18n="absatzSSEins"></p>
+                        <p id="absatzSSZwei" data-i18n="absatzSSZwei"></p> 
+                        <p id="absatzSSDrei" data-i18n="absatzSSDrei"></p>
+                        <ul>
+                            <li id="absatzSSVier" data-i18n="absatzSSVier"></li>
+                            <li id="absatzSSFuenf" data-i18n="absatzSSFuenf"></li>
+                            <li id="absatzSSSechs" data-i18n="absatzSSSechs"></li>
+                            <li id="absatzSSSieben" data-i18n="absatzSSSieben"></li>
+                        </ul> 
+                        <p id="absatzSSAcht" data-i18n="absatzSSAcht"></p>
+                        <ul> 
+                            <li id="absatzSSNeun" data-i18n="absatzSSNeun"></li> 
+                            <li id="absatzSSZehn" data-i18n="absatzSSZehn"></li>
+                        </ul>
+                        <p id="absatzSSElf" data-i18n="absatzSSElf"></p>
+                        <ul>
+                            <li id="absatzSSZwoelf" data-i18n="absatzSSZwoelf"></li>
+                            <li id="absatzSSDreizehn" data-i18n="absatzSSDreizehn"></li>
+                            <li id="absatzSSVierzehn" data-i18n="absatzSSVierzehn"></li>
+                        </ul>
+                        <h4 id="headSDrei" data-i18n="headSDrei"></h4> 
+                        <p id="absatzSSSEins" data-i18n="absatzSSSEins"></p>
+                        <p id="absatzSSSZwei" data-i18n="absatzSSSZwei"></p> 
+                        <p id="absatzSSSDrei" data-i18n="absatzSSSDrei"></p>
+                        <ul> 
+                            <li id="absatzSSSVier" data-i18n="absatzSSSVier"></li>
+                            <li id="absatzSSSFuenf" data-i18n="absatzSSSFuenf"></li>
+                            <li id="absatzSSSSechs" data-i18n="absatzSSSSechs"></li>
+                            <li id="absatzSSSSieben" data-i18n="absatzSSSSieben"></li>
+                        </ul>
+                        <p id="absatzSSSAcht" data-i18n="absatzSSSAcht"></p>
+                        <ul>
+                            <li id="absatzSSSNeun" data-i18n="absatzSSSNeun"></li> 
+                            <li id="absatzSSSZehn" data-i18n="absatzSSSZehn"></li>
+                        </ul> 
+                        <p id="absatzSSSElf" data-i18n="absatzSSSElf"></p>
+                        <ul>
+                            <li id="absatzSSSZwoelf" data-i18n="absatzSSSZwoelf"></li>
+                            <li id="absatzSSSDreizehn" data-i18n="absatzSSSDreizehn"></li>
+                            <li id="absatzSSSVierzehn" data-i18n="absatzSSSVierzehn"></li>
+                        </ul>
+                    </div>
+                    <div class="contentKarriere" id="freiwilligendienste" style="display: none;">
+                        <h4 id="headFEins" data-i18n="headFEins"></h4> 
+                        <p id="absatzFEeins" data-i18n="absatzFEeins"></p>
+                        <p id="absatzFZwei" data-i18n="absatzFZwei"></p>
+                        <p id="absatzFDrei" data-i18n="absatzFDrei"></p> 
+                        <p id="absatzFVier" data-i18n="absatzFVier"></p> 
+                        <p id="absatzFFuenf" data-i18n="absatzFFuenf"></p> 
+                        <p id="absatzFSechs" data-i18n="absatzFSechs"></p>
+                        <h4 id="headFZwei" data-i18n="headFZwei"></h4> 
+                        <p id="absatzFFEeins" data-i18n="absatzFFEeins"></p>
+                        <p id="absatzFFZwei" data-i18n="absatzFFZwei"></p>
+                        <p id="absatzFFDrei" data-i18n="absatzFFDrei"></p> 
+                        <p id="absatzFFVier" data-i18n="absatzFFVier"></p> 
+                        <p id="absatzFFFuenf" data-i18n="absatzFFFuenf"></p> 
+                        <p id="absatzFFSechs" data-i18n="absatzFFSechs"></p>
+                        <h4 id="headFDrei" data-i18n="headFDrei"></h4> 
+                        <p id="absatzFFFEeins" data-i18n="absatzFFFEeins"></p>
+                        <p id="absatzFFFZwei" data-i18n="absatzFFFZwei"></p>
+                        <p id="absatzFFFDrei" data-i18n="absatzFFFDrei"></p> 
+                        <p id="absatzFFFVier" data-i18n="absatzFFFVier"></p> 
+                        <p id="absatzFFFFuenf" data-i18n="absatzFFFFuenf"></p> 
+                        <p id="absatzFFFSechs" data-i18n="absatzFFFSechs"></p> 
+                    </div>
+                    <div class="contentKarriere" id="praktika" style="display: none;">
+                        <h4 id="headPEins" data-i18n="headPEins"></h4> 
+                        <p id="absatzPEeins" data-i18n="absatzPEeins"></p>
+                        <p id="absatzPZwei" data-i18n="absatzPZwei"></p>
+                        <p id="absatzPDrei" data-i18n="absatzPDrei"></p> 
+                        <p id="absatzPVier" data-i18n="absatzPVier"></p> 
+                        <p id="absatzPFuenf" data-i18n="absatzPFuenf"></p> 
+                        <h4 id="headPZwei" data-i18n="headPZwei"></h4> 
+                        <p id="absatzPPEeins" data-i18n="absatzPPEeins"></p>
+                        <p id="absatzPPZwei" data-i18n="absatzPPZwei"></p>
+                        <p id="absatzPPDrei" data-i18n="absatzPPDrei"></p> 
+                        <p id="absatzPPVier" data-i18n="absatzPPVier"></p> 
+                        <p id="absatzPPFuenf" data-i18n="absatzPPFuenf"></p> 
+                        <p id="absatzPPSechs" data-i18n="absatzPPSechs"></p>
+                        <h4 id="headPDrei" data-i18n="headPDrei"></h4> 
+                        <p id="absatzPPPEeins" data-i18n="absatzPPPEeins"></p>
+                        <p id="absatzPPPZwei" data-i18n="absatzPPPZwei"></p>
+                        <p id="absatzPPPDrei" data-i18n="absatzPPPDrei"></p> 
+                        <p id="absatzPPPVier" data-i18n="absatzPPPVier"></p> 
+                        <p id="absatzPPPFuenf" data-i18n="absatzPPPFuenf"></p> 
+                        <p id="absatzPPPSechs" data-i18n="absatzPPPSechs"></p> 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="bottombar">  <!--Fußzeile-->
+            <div id="grid6">
+                <p id="fusszeile" data-i18n="fusszeile"></p>
+                <p><a id="impressum" data-i18n="impressum" href="impressum.html"></a> | 
+                    <a id="datenschutz" data-i18n="datenschutz" href="datenschutz.html"></a> | 
+                    <a id="agb" data-i18n="agb" href="agb.html"></a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="tabsKarriere.js"></script>
+    <script src="spracheKarriere.js"></script>
+</body>
+</html>
